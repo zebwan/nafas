@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nafas — Healthcare & Clinic</title>
+  <meta name="description" content="Nafas — Modern healthcare clinic landing page." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <!-- ===== TOP BAR (white) ===== -->
+<div class="topbar">
+  <div class="container topbar-in">
+    <a class="brand compact" href="#">
+      <span class="logo" aria-hidden="true"></span>
+      <span>Nafas</span>
+    </a>
+
+    <div class="topbar-meta">
+      <!-- Email -->
+      <a class="meta-item" href="mailto:hello@nafas.health">
+        <span class="meta-ico" aria-hidden="true">
+          <!-- mail icon -->
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/>
+            <path d="m22 8-10 6L2 8"/>
+          </svg>
+        </span>
+        <span class="meta-label">Email:</span>
+        <span class="meta-val">hello@nafas.health</span>
+      </a>
+
+      <!-- Emergency Call -->
+      <a class="meta-item" href="tel:+60123456789">
+        <span class="meta-ico" aria-hidden="true">
+          <!-- phone icon -->
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M22 16.92v2a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.1 4.18 2 2 0 0 1 4.11 2h2a2 2 0 0 1 2 1.72c.12.89.3 1.76.54 2.6a2 2 0 0 1-.45 2.11L7.1 9.91a16 16 0 0 0 6 6l1.48-1.07a2 2 0 0 1 2.11-.45c.84.24 1.71.42 2.6.54A2 2 0 0 1 22 16.92Z"/>
+          </svg>
+        </span>
+        <span class="meta-label">Emergency Call:</span>
+        <span class="meta-val">+60 12-345 6789</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+
+  <!-- ===== NAV PILL (rounded colored bar) ===== -->
+  <div class="nav-wrap">
+    <div class="container">
+      <div class="nav-shell">
+        <nav class="nav">
+          <button class="hamburger btn ghost" id="menuBtn" aria-label="Open Menu">Menu</button>
+
+          <ul id="menu" class="links">
+            <li><a href="#about" class="active">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#care">Care</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+
+          <a class="btn outline" href="#book">Book Appointment</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- ===== HERO STRIP (big rounded container with arcs) ===== -->
+    <section class="strip" id="services">
+      <div class="strip-in">
+        <div class="badge">Services</div>
+        <h1>Comprehensive Care for Every Stage of Life</h1>
+        <p>Your well-being comes first. Modern treatment, friendly doctors, and a simple booking flow.</p>
+      </div>
+    </section>
+    <!-- ===== ABOUT / HERO BLOCK ===== -->
+    <section class="about" id="about">
+      <div class="about-img">
+        <img src="assets/doctors-group.png" alt="Nafas doctors team">
+      </div>
+
+      <div class="about-text">
+        <div class="badge">OUR SERVICES</div>
+        <h2>Your Health, Our Priority</h2>
+        <p>
+          At Nafas Medical, our mission is to serve the community with 
+          compassionate care, modern facilities, and trusted expertise.
+        </p>
+
+        <!-- Emergency Call Card -->
+        <div class="emergency-card">
+          <img src="assets/doctools.png" alt="Emergency Icon" class="icon">
+          <div>
+            <strong>Emergency Call</strong>
+            <p>For urgent assistance, reach us anytime at +60 12-345 6789.</p>
+          </div>
+        </div>
+
+        <p class="note">
+          Our dedicated unit specializes in diagnosis, treatment, and 
+          management of health conditions with state-of-the-art equipment 
+          and certified medical professionals.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- ===== SERVICES GRID ===== -->
+    <section class="services">
+      <div class="grid">
+        <div class="card primary">
+          <div class="ico">🩺</div>
+          <h3>Primary Care</h3>
+          <p>General consultations and preventive checkups.</p>
+        </div>
+        <div class="card">
+          <div class="ico">💉</div>
+          <h3>Vaccinations</h3>
+          <p>Stay protected with a full range of vaccines.</p>
+        </div>
+        <div class="card">
+          <div class="ico">❤️</div>
+          <h3>Cardiology</h3>
+          <p>Screening and treatment for heart health.</p>
+        </div>
+        <div class="card">
+          <div class="ico">🦷</div>
+          <h3>Dental</h3>
+          <p>Cleaning, fillings, and cosmetic dentistry.</p>
+        </div>
+        <div class="card">
+          <div class="ico">🧸</div>
+          <h3>Pediatrics</h3>
+          <p>Gentle care for infants, kids, and teens.</p>
+        </div>
+        <div class="card">
+          <div class="ico">👩‍⚕️</div>
+          <h3>Women’s Health</h3>
+          <p>OB/GYN services and wellness programs.</p>
+        </div>
+      </div>
+    </section>
+
+   <!-- ===== FEATURE / CTA ===== -->
+<section class="feature" id="care">
+  <!-- decorative arc layers -->
+  <div class="feature-glow"></div>
+  <div class="feature-arc-left"></div>
+  <div class="feature-arc-right"></div>
+
+  <div class="feature-in container">
+    <!-- LEFT: copy + CTA -->
+    <div class="feature-copy">
+      <div class="badge">OUR SERVICES</div>
+      <h2>World-Class Healthcare Services for You and Your Loved Ones</h2>
+      <p>Compassion, expertise, and innovation — all in one place.</p>
+      <a href="#book" class="btn light">More Services →</a>
+    </div>
+
+    <!-- RIGHT: mini cards -->
+    <!-- RIGHT: mini cards -->
+<div class="feature-grid">
+  <article class="mini-card">
+    <div class="mini-icon">
+      <img src="assets/emergency-care.png" alt="Emergency icon">
+    </div>
+    <div class="mini-body">
+      <h4>Emergency Care</h4>
+      <p>24/7 urgent support and stabilization.</p>
+    </div>
+  </article>
+
+  <article class="mini-card">
+    <div class="mini-icon">
+      <img src="assets/primary-care.png" alt="Primary care icon">
+    </div>
+    <div class="mini-body">
+      <h4>Primary Care</h4>
+      <p>Personalized consultations & prevention.</p>
+    </div>
+  </article>
+
+  <article class="mini-card">
+    <div class="mini-icon">
+      <img src="assets/women-health.png" alt="Women’s health icon">
+    </div>
+    <div class="mini-body">
+      <h4>Women’s Health</h4>
+      <p>Obstetrics & gynecology services.</p>
+    </div>
+  </article>
+
+  <article class="mini-card">
+    <div class="mini-icon">
+      <img src="assets/pediatric-care.png" alt="Pediatric icon">
+    </div>
+    <div class="mini-body">
+      <h4>Pediatric Care</h4>
+      <p>Comprehensive healthcare for children.</p>
+    </div>
+  </article>
+</div>
+
+  </div>
+
+  <!-- DOCTOR IMAGE (bottom-left) -->
+  <figure class="feature-doctor">
+    <img src="assets/doctor.png" alt="Doctor" />
+  </figure>
+
+  <div class="feature-caption container">
+    Ensuring wellness with excellence, compassion, and innovation.
+  </div>
+</section>
+<!-- ===== STEPS ===== -->
+<section class="steps container" id="steps">
+  <h2 class="steps-title">4 Easy Steps And Get Your Solution</h2>
+  <p class="step-copy">
+  Explore doctor profiles in detail, specialties, years of experience, languages, clinic locations, patient reviews, and real-time availability so you can confidently choose the right provider.
+</p>
+
+  <div class="steps-track">
+    <!-- Step 1 (active) -->
+    <article class="step is-active">
+      <div class="step-icon">
+        <!-- Doctor/profile icon -->
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="12" cy="7.5" r="3.5"></circle>
+          <path d="M5 20a7 7 0 0 1 14 0"></path>
+        </svg>
+      </div>
+      <h3 class="step-head">Check Doctor Profile</h3>
+      <p class="step-copy">
+  Share your symptoms and medical history in a short form; our care team reviews your request and confirms a consultation time that fits your schedule.
+</p>
+    </article>
+
+    <!-- Step 2 -->
+    <article class="step">
+      <div class="step-icon">
+        <!-- Chat/consultation icon -->
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"></path>
+        </svg>
+      </div>
+      <h3 class="step-head">Request Consultation</h3>
+      <p class="step-copy">
+  Choose an in-clinic appointment or a secure telehealth video call; you’ll receive reminders, directions, and any pre-visit instructions automatically.
+</p>
+    </article>
+
+    <!-- Step 3 -->
+    <article class="step">
+      <div class="step-icon">
+        <!-- Calendar icon -->
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <rect x="3" y="5" width="18" height="16" rx="2"></rect>
+          <path d="M16 3v4M8 3v4M3 11h18"></path>
+        </svg>
+      </div>
+      <h3 class="step-head">Schedule Meeting</h3>
+      <p class="step-copy">
+  After your visit, get a clear treatment plan, e-prescriptions, and follow-up guidance in your inbox — with easy rebooking if you need it.
+</p>
+    </article>
+
+    <!-- Step 4 -->
+    <article class="step">
+      <div class="step-icon">
+        <!-- Check/solution icon -->
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M20 6 9 17l-5-5"></path>
+        </svg>
+      </div>
+      <h3 class="step-head">Get Your Solution</h3>
+      <p class="step-copy">Receive guidance, prescriptions, and a clear plan to feel your best.</p>
+    </article>
+  </div>
+</section>
+
+
+    <!-- ===== CONTACT / BOOK ===== -->
+    <section id="contact" class="contact">
+      <div class="contact-card">
+        <div>
+          <h3>Visit Us</h3>
+          <p>123 Jalan Harmoni, 47500 Subang Jaya, Selangor</p>
+          <p><strong>Hours:</strong> Mon–Sun, 8:00 AM – 10:00 PM</p>
+          <p><strong>Email:</strong> hello@nafas.health</p>
+        </div>
+        <div id="book">
+          <h3>Quick Booking</h3>
+          <form onsubmit="event.preventDefault(); alert('Appointment request sent!');">
+            <div class="row">
+              <input type="text" placeholder="Full Name" required>
+              <input type="tel" placeholder="Phone Number" required>
+            </div>
+            <div class="row">
+              <input type="email" placeholder="Email" required>
+              <input type="date" required>
+            </div>
+            <textarea rows="4" placeholder="Reason for visit"></textarea>
+            <button class="btn" type="submit">Send Request</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+  <div class="container footer-in">
+    <div class="fbrand">
+      <span class="logo" aria-hidden="true"></span>
+      <span class="fname">Nafas</span>
+      <p class="ftag">Ensuring wellness with excellence, compassion, and innovation.</p>
+    </div>
+
+    <div class="fcol">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#blog">Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="fcol">
+      <h5>Product</h5>
+      <ul>
+        <li><a href="#get-started">Get Started</a></li>
+        <li><a href="#style">Style Guide</a></li>
+        <li><a href="#changelog">Changelog</a></li>
+        <li><a href="#license">License</a></li>
+        <li><a href="#more">More Templates</a></li>
+      </ul>
+    </div>
+
+    <div class="fcol">
+      <h5>Contact Us</h5>
+      <ul class="fcontact">
+        <li>
+          <a href="mailto:hello@nafas.health">
+            <span class="fi">
+              <!-- mail -->
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/>
+                <path d="m22 8-10 6L2 8"/>
+              </svg>
+            </span>
+            hello@nafas.health
+          </a>
+        </li>
+        <li>
+          <a href="tel:+60123456789">
+            <span class="fi">
+              <!-- phone -->
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M22 16.92v2a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.1 4.18 2 2 0 0 1 4.11 2h2a2 2 0 0 1 2 1.72c.12.89.3 1.76.54 2.6a2 2 0 0 1-.45 2.11L7.1 9.91a16 16 0 0 0 6 6l1.48-1.07a2 2 0 0 1 2.11-.45c.84.24 1.71.42 2.6.54A2 2 0 0 1 22 16.92Z"/>
+              </svg>
+            </span>
+            +60 12-345 6789
+          </a>
+        </li>
+        <li>
+          <span class="fi">
+            <!-- pin -->
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 21s7-4.5 7-10a7 7 0 1 0-14 0c0 5.5 7 10 7 10z"/>
+              <circle cx="12" cy="11" r="3"/>
+            </svg>
+          </span>
+          Jalan Harmoni, Subang Jaya
+        </li>
+      </ul>
+
+      <div class="fsocial">
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H8v-3h2.4V9.5c0-2.4 1.4-3.7 3.6-3.7 1 0 2 .17 2 .17v2.3h-1.1c-1.1 0-1.5.7-1.5 1.4V12H18l-.4 3h-2.6v7A10 10 0 0 0 22 12z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.9a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"/></svg>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M22 5.8c-.7.3-1.5.6-2.3.7a3.8 3.8 0 0 0-6.5 3.5A10.8 10.8 0 0 1 3 5.3a3.8 3.8 0 0 0 1.2 5 3.8 3.8 0 0 1-1.7-.5 3.8 3.8 0 0 0 3 3.7 3.9 3.9 0 0 1-1.7.1 3.8 3.8 0 0 0 3.5 2.6A7.7 7.7 0 0 1 2 18.6a10.9 10.9 0 0 0 5.9 1.7c7.1 0 11-5.9 11-11v-.5c.8-.6 1.5-1.3 2.1-2.1z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© 2025 Nafas. All rights reserved.</span>
+    <span><a href="#">Privacy</a> · <a href="#">Terms</a></span>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
