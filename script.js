@@ -1,76 +1,60 @@
 "use strict";
 
-/* ====== Elements ====== */
 const menuBtn = document.getElementById("menuBtn");
 const menu = document.getElementById("menu");
 const MOBILE_BP = 980;
 
-/* ====== Helpers ====== */
 function isMobile() {
   return window.innerWidth <= MOBILE_BP;
 }
 
-function openMenu() {
-  // Turn the nav links into a dropdown overlay under the pill bar
-  menu.style.display = "flex";
-  menu.style.flexDirection = "column";
-  menu.style.position = "absolute";
-  menu.style.left = "20px";
-  menu.style.right = "20px";
-  menu.style.top = "calc(100% + 8px)";
-  menu.style.padding = "14px";
-  menu.style.gap = "10px";
-  menu.style.background = "#ffffff";
-  menu.style.border = "1px solid rgba(2,6,23,.10)";
-  menu.style.borderRadius = "14px";
-  menu.style.boxShadow = "0 18px 50px rgba(2,6,23,.08)";
-  menu.dataset.open = "true";
-  if (menuBtn) menuBtn.textContent = "Close";
+function setMenu(open) {
+  if (!menu || !menuBtn) return;
+  menu.classList.toggle("is-open", open);
+  menuBtn.setAttribute("aria-expanded", String(open));
+  menuBtn.textContent = open ? "Close" : "Menu";
 }
 
-function closeMenu() {
-  menu.style.display = "none";
-  menu.removeAttribute("style");
-  menu.dataset.open = "false";
-  if (menuBtn) menuBtn.textContent = "Menu";
-}
-
-function ensureMenuForViewport() {
+function syncMenuWithViewport() {
+  if (!menu || !menuBtn) return;
   if (!isMobile()) {
-    menu.removeAttribute("style");
-    menu.dataset.open = "false";
-    if (menuBtn) menuBtn.textContent = "Menu";
-  } else {
-    if (menu.dataset.open !== "true") menu.style.display = "none";
+    setMenu(false);
   }
 }
 
-/* ====== Toggle ====== */
 if (menuBtn && menu) {
   menuBtn.addEventListener("click", () => {
     if (!isMobile()) return;
-    const open = menu.dataset.open === "true";
-    open ? closeMenu() : openMenu();
+    setMenu(!menu.classList.contains("is-open"));
   });
 }
 
-/* ====== Smooth Scroll ====== */
-document.addEventListener("click", (e) => {
-  const a = e.target.closest('a[href^="#"]');
-  if (!a) return;
+document.addEventListener("click", (event) => {
+  const link = event.target.closest('a[href^="#"]');
+  if (!link) return;
 
-  const id = a.getAttribute("href").slice(1);
+  const id = link.getAttribute("href").slice(1);
   if (!id) return;
 
   const target = document.getElementById(id);
   if (!target) return;
 
-  e.preventDefault();
+  event.preventDefault();
   target.scrollIntoView({ behavior: "smooth", block: "start" });
 
-  if (isMobile() && menu.dataset.open === "true") closeMenu();
+  if (isMobile()) setMenu(false);
 });
 
-/* ====== Resize ====== */
-window.addEventListener("resize", ensureMenuForViewport);
-ensureMenuForViewport();
+document.addEventListener("click", (event) => {
+  if (!isMobile() || !menu || !menuBtn) return;
+  const clickedInsideMenu = menu.contains(event.target);
+  const clickedButton = menuBtn.contains(event.target);
+  if (!clickedInsideMenu && !clickedButton) setMenu(false);
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") setMenu(false);
+});
+
+window.addEventListener("resize", syncMenuWithViewport);
+syncMenuWithViewport();
